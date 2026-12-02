@@ -2,7 +2,7 @@ Getting Started
 ---------------
 
 To provide a consistent environment for everyone, these tutorials use the
-[NDP (National Discovery Platform)](https://www.nationaldiscoveryplatform.org/) JupyterHub
+[NDP (National Discovery Platform)](https://nationaldataplatform.org/) JupyterHub
 to provide a web-based workspace with a terminal and notebook environment.
 
 1. If you don't have one already, sign up for a (free) GitHub account.

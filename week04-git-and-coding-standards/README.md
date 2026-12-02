@@ -281,6 +281,44 @@ point to this new commit.
 If you are in detached HEAD state, Git doesn't know what branch you are on and it is complaining.
 Nothing is wrong, it is just a side effect of how Git tracks branches.
 
+### .gitignore
+
+You will often have files in your project directory that you do _not_ want Git to track.
+Common examples include compiled files, temporary files, and editor settings.
+In Python projects you will see `__pycache__/` directories and `.pyc` files that Python creates automatically.
+JupyterLab creates `.ipynb_checkpoints/` directories.
+You don't want these cluttering up your `git status` output or accidentally getting committed.
+
+Git uses a file called `.gitignore` to know which files and directories to ignore.
+Create one in the root of your repository:
+
+    # in ~/test
+    $ cat > .gitignore << 'EOF'
+    # Python
+    __pycache__/
+    *.pyc
+
+    # Jupyter
+    .ipynb_checkpoints/
+
+    # OS files
+    .DS_Store
+    EOF
+
+Now `git status` will no longer show those files as untracked.
+The `.gitignore` file itself should be committed so that everyone working on the project shares the same ignore rules.
+
+    $ git add .gitignore
+    $ git commit -m "Add .gitignore"
+
+Each line in `.gitignore` is a pattern.
+A trailing slash like `__pycache__/` matches only directories.
+An asterisk `*` matches any characters, so `*.pyc` matches all files ending in `.pyc`.
+Lines starting with `#` are comments.
+
+You can find ready-made `.gitignore` templates for many languages at [github.com/github/gitignore](https://github.com/github/gitignore).
+The [Python template](https://github.com/github/gitignore/blob/main/Python.gitignore) is a good starting point for scientific computing projects.
+
 
 ## Working with GitHub
 
