@@ -22,7 +22,7 @@ We first need to install a few python libraries:
 To interact with the cloud storage, you need credentials.
 These should **NEVER** be committed to GitHub.
 
-1.  Copy `week08-cloud-computing/.env-template` to `week08-cloud-computing/.env`.
+1.  Copy `week09-cloud-computing/.env-template` to `week09-cloud-computing/.env`.
 2.  Add the DigitalOcean Spaces keys to this file. The key will be distributed in class.
 
 We can see if it works by running the list items script in this directory.
@@ -62,7 +62,7 @@ Take a look at [`openalex_map_reduce.py`](./openalex_map_reduce.py). This script
 
 Run the script from your terminal:
 
-	$ cd week08-cloud-computing
+	$ cd week09-cloud-computing
 	$ ./openalex_map_reduce.py group1
 
 The aggregated metadata is writen to the file `openalex_summary.json`.
