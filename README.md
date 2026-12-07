@@ -46,7 +46,7 @@ If a test fails you can troubleshoot, and try again.
 You are be expected to complete the exercises before the week's technical session.
 
 
-## Spring 2026 Technical Program Calendar
+## Spring 2027 Technical Program Calendar
 
 | Week                | Content                                             |
 |---------------------|-----------------------------------------------------|
@@ -57,9 +57,9 @@ You are be expected to complete the exercises before the week's technical sessio
 | [Week 4][week04]    | Version Control                                     |
 | [Week 5][week05]    | Containers and debugging                            |
 | [Week 6][week06]    | FAIR data and systems                               |
-| [Week 7][week07]    | Software architecture and systems; digital archives |
-| [Week 8][week08]    | Cloud computing                                     |
-| Week 9              | Spring break!                                       |
+| Week 7              | Spring break!                                       |
+| [Week 8][week08]    | Software architecture and systems; digital archives |
+| [Week 9][week09]    | Cloud computing                                     |
 | [Week 10][week10]   | Data workflows                                      |
 | [Week 11][week11]   | Machine Learning                                    |
 | [Week 11b][week11b] | Neural Networks                                     |
@@ -105,8 +105,8 @@ license.
 [week04]: ./week04-git-and-coding-standards
 [week05]: ./week05-containers-and-debugging
 [week06]: ./week06-fair-data
-[week07]: ./week07-architecture-and-archives
-[week08]: ./week08-cloud-computing
+[week08]: ./week08-architecture-and-archives
+[week09]: ./week09-cloud-computing
 [week10]: ./week10-data-workflows
 [week11]: ./week11-machine-learning
 [week11b]: ./week11b-neural-networks
