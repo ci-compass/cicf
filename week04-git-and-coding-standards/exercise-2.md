@@ -24,7 +24,7 @@ Make sure you are on the `main` branch:
 
         echo "Test Repository - Main Version" > README.md
         git add README.md
-        git commit -m "Update title on main"
+        git commit -m "Add title on main"
 
 2. Create a new branch called `experiment` and switch to it:
 
@@ -36,18 +36,24 @@ Make sure you are on the `main` branch:
         git add README.md
         git commit -m "Update title on experiment"
 
-4. Switch back to `main` and try to merge the `experiment` branch:
+4. Switch back to `main` and make a conflicting change:
 
         git checkout main
+        echo "Test Repository - Updated Version" > README.md
+        git add README.md
+        git commit -m "Update title on main"
+
+5. Now merge the `experiment` branch:
+
         git merge experiment
 
-    Git will report a conflict because both branches changed the same line.
+Git will report a conflict because both branches changed the same line.
 
-5. Open `README.md`. You will see conflict markers that look like this:
+6. Open `README.md`. You will see conflict markers that look like this:
 
     ```
     <<<<<<< HEAD
-    Test Repository - Main Version
+    Test Repository - Updated Version
     =======
     Test Repository - Experiment Version
     >>>>>>> experiment
@@ -56,20 +62,20 @@ Make sure you are on the `main` branch:
     The section between `<<<<<<< HEAD` and `=======` is what is on your current branch (`main`).
     The section between `=======` and `>>>>>>> experiment` is what is on the branch being merged.
 
-6. Edit the file to resolve the conflict. Remove the conflict markers and keep whichever version you prefer, or combine them into something new. For example:
+7. Edit the file to resolve the conflict. Remove the conflict markers and keep whichever version you prefer, or combine them into something new. For example:
 
     ```
     Test Repository - Merged Version
     ```
 
-7. Save the file, then tell Git the conflict is resolved:
+8. Save the file, then tell Git the conflict is resolved:
 
         git add README.md
         git merge --continue
 
     You will be asked to write a commit message for the merge commit. Save and close the editor.
 
-8. Verify the merge by looking at the history:
+9. Verify the merge by looking at the history:
 
         git log --graph --oneline
 
