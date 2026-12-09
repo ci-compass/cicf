@@ -86,7 +86,7 @@ You can reach the team by emailing cicf@ci-compass.org
 
 The CICF course was developed with support from the National Science
 Foundation Office of Advanced Cyberinfrastructure in the Directorate
-for Computer Information Science under Grant #2127548.
+for Computer Information Science under awards 2127548 and 2626158.
 
 ## License
 
