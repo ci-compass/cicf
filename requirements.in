@@ -5,3 +5,9 @@ matplotlib
 h5py
 pandas
 jupyterlab
+requests
+scikit-learn
+seaborn
+xgboost
+boto3
+python-dotenv
