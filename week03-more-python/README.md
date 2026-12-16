@@ -1,6 +1,6 @@
 # CICF Week 3
 
-There are many things with Python that are left to go over, so the tutorial will look at Jupyter notebooks and the Pandas library.
+This week continues with Python, covering the Pandas library and working with real scientific data.
 
 The goals for this tutorial are:
 
@@ -10,22 +10,16 @@ The goals for this tutorial are:
 
 ## Tutorial
 
-You can run Jupyter notebooks in the NDP JupyterHub workspace.
-Open the [first notebook](./1-introduction.ipynb) by clicking on it in the JupyterLab File Browser.
-When the notebook opens, select a Python kernel if prompted.
-You can then execute the code cells in the notebook by putting the cursor in the cell and typing Shift-Return.
-
-
-## Pandas
+### Pandas
 
 There is an extremely useful tool for working with CSV data called Pandas.
-Open and work through the [second notebook](./2-pandas.ipynb).
+Open and work through the [Pandas notebook](./1-pandas.ipynb).
 
 
-## LIGO
+### LIGO
 
-Finally, lets look at some scientific data from a major facility.
-This is in the [third notebook](./3-plot-ligo-data.ipynb)
+Next, let's look at some scientific data from a major facility.
+Open and work through the [LIGO notebook](./2-plot-ligo-data.ipynb).
 
 
 
