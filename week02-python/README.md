@@ -10,8 +10,6 @@ The goals for the week 2 lab are:
 Open the [week02-tutorial.ipynb](./week02-tutorial.ipynb) notebook in JupyterLab and work through it.
 Run each code cell with **Shift+Enter** and follow the explanations.
 
-For a more in-depth introduction to Python, see [python.md](./python.md).
-
 ## Exercises
 
 Complete the exercises in `exercise-1.py` and `exercise-2.py`.
