@@ -50,10 +50,12 @@ The required Python packages (`scikit-learn`, `seaborn`, `xgboost`, `boto3`, and
 We are going to work with mosquito data collected by the National Ecological Observatory Network (NEON).
 The data is hosted on the CICF cloud storage in Digital Ocean.
 
-In your group, you will:
+You will:
 1. Download the dataset using `boto3`.
 2. Clean and preprocess the data.
 3. Train a Random Forest model to predict mosquito counts.
+4. Train and evaluate an XGBoost model.
+5. Compare the models, interpret feature importance, and write a short reflection describing your choices, results, limitations, and one proposed improvement.
 
 The activity is in the notebook [mosquito-random-forest.ipynb](mosquito-random-forest.ipynb).
 
